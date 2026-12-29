@@ -1,10 +1,18 @@
 # PRISMA Baixador
 
-Baixador de vídeos de redes sociais para Android. Cola o link (ou compartilha de outro app) →
-baixa → salva na galeria. Motor `youtubedl-android` (yt-dlp + ffmpeg no aparelho).
+Aplicativo Android que salva vídeo ou áudio de um link direto na galeria. Tudo roda no aparelho.
 
-> Companheiro de bolso do [PRISMA desktop](../PC%20-%20PRISMA). Público primeiro; login para
-> conteúdo privado vem na fase 2. Distribuição = APK no GitHub Release (não Play Store).
+## Como usar
+
+1. Baixe o APK na [versão mais recente](https://github.com/Paulothedeveloper/prisma-baixador/releases/latest). Na dúvida, escolha o arquivo `universal`.
+2. Abra o arquivo no celular e permita a instalação.
+3. Cole o link no aplicativo, ou use Compartilhar em outro aplicativo, e escolha vídeo ou áudio.
+
+O arquivo aparece em `Download/PRISMA`. Precisa do Android 8 ou mais novo.
+
+Baixe apenas o que é seu ou o que você tem permissão para usar.
+
+Este é o companheiro de bolso do [PRISMA](https://paulocodex.com/prisma), o gerenciador de acervo para quem edita vídeo no Windows. Dúvidas: contato@paulocodex.com
 
 ## Build
 
