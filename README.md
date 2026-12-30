@@ -1,10 +1,12 @@
 # PRISMA Baixador
 
+> **Este aplicativo agora faz parte do [PRISMA-showcase](https://github.com/Paulothedeveloper/PRISMA-showcase).** Baixe por lá. Este repositório fica arquivado, só para quem já tem o aplicativo instalado.
+
 Aplicativo Android que salva vídeo ou áudio de um link direto na galeria. Tudo roda no aparelho.
 
 ## Como usar
 
-1. Baixe o APK na [versão mais recente](https://github.com/Paulothedeveloper/prisma-baixador/releases/latest). Na dúvida, escolha o arquivo `universal`.
+1. Baixe o APK na [versão mais recente](https://github.com/Paulothedeveloper/PRISMA-showcase/releases/tag/android-v1.4.0). Na dúvida, escolha o arquivo `universal`.
 2. Abra o arquivo no celular e permita a instalação.
 3. Cole o link no aplicativo, ou use Compartilhar em outro aplicativo, e escolha vídeo ou áudio.
 
